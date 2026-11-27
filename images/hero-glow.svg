@@ -1,0 +1,10 @@
+<svg width="909" height="1110" viewBox="0 0 909 1110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="0.24" filter="url(#hero-glow)">
+    <circle cx="623.008" cy="486.4" r="288" fill="#80BBFF"/>
+  </g>
+  <defs>
+    <filter id="hero-glow" x="0" y="-136.608" width="1246.02" height="1246.02" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="167.5"/>
+    </filter>
+  </defs>
+</svg>

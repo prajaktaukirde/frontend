@@ -1,0 +1,36 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g clip-path="url(#clip0_1_931)">
+    <rect width="1440" height="900" fill="#FEFEFE" />
+    <g opacity="0.24" filter="url(#filter0_f_1_931)">
+      <path d="M-89.9144 660.485C-51.1714 707.53 1.49653 741.071 60.5115 756.283C119.526 771.496 181.846 767.595 238.503 745.142C295.16 722.69 343.235 682.843 375.809 631.334C408.383 579.826 423.778 519.312 419.779 458.5C415.78 397.687 392.592 339.711 353.552 292.912C314.513 246.114 261.634 212.906 202.524 198.067C143.414 183.228 81.1208 187.523 24.6066 210.333C-31.9078 233.143 -79.7293 273.293 -111.977 325.006L132.4 477.4L-89.9144 660.485Z" fill="#409AFF" />
+    </g>
+    <g opacity="0.24" filter="url(#filter1_f_1_931)">
+      <path d="M1282.31 170.59C1211.05 210.883 1149.14 268.799 1109.97 331.826C1070.79 394.854 1057.5 457.932 1072.95 507.436C1088.4 556.94 1131.37 588.894 1192.56 596.395C1253.75 603.897 1328.26 586.343 1399.99 547.527C1471.72 508.711 1534.91 451.749 1575.91 388.945C1616.91 326.142 1632.43 262.539 1619.11 211.877C1605.8 161.216 1564.72 127.562 1504.75 118.187C1444.78 108.811 1370.73 124.467 1298.61 161.771L1315.62 232.942C1361.42 209.25 1408.45 199.308 1446.53 205.262C1484.62 211.216 1510.71 232.589 1519.17 264.764C1527.62 296.939 1517.77 337.333 1491.73 377.219C1465.69 417.106 1425.56 453.282 1380 477.934C1334.45 502.586 1287.13 513.734 1248.26 508.97C1209.4 504.206 1182.12 483.912 1172.3 452.472C1162.49 421.033 1170.93 380.972 1195.81 340.943C1220.69 300.915 1260.01 264.133 1305.27 238.543L1282.31 170.59Z" fill="#FF725E" />
+    </g>
+  </g>
+  <defs>
+    <filter id="filter0_f_1_931" x="-438.977" y="-137.601" width="1186.38" height="1230" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+      <feGaussianBlur stdDeviation="163.5" result="effect1_foregroundBlur_1_931" />
+    </filter>
+    <filter id="filter1_f_1_931" x="739.663" y="-211.47" width="1211.1" height="1136.56" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+      <feGaussianBlur stdDeviation="163.5" result="effect1_foregroundBlur_1_931" />
+    </filter>
+    <filter id="filter2_d_1_931" x="224" y="308.5" width="992" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+      <feOffset dy="10" />
+      <feGaussianBlur stdDeviation="22" />
+      <feComposite in2="hardAlpha" operator="out" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0" />
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_931" />
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_931" result="shape" />
+    </filter>
+    <clipPath id="clip0_1_931">
+      <rect width="1440" height="900" fill="white" />
+    </clipPath>
+  </defs>
+</svg>
